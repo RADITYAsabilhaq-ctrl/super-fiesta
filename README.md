@@ -4,7 +4,7 @@ from pymongo import MongoClient
 from bson import ObjectId
 import os
 
-app = Flask(__name__)
+app = Flask(__Time-in__)
 
 MONGO_URI = os.environ.get("MONGO_URI")
 client = MongoClient(MONGO_URI)
